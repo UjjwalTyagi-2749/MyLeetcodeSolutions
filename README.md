@@ -53,6 +53,7 @@ Tracking my DSA journey through LeetCode — solutions in C++, covering arrays, 
 | [0886-possible-bipartition](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0886-possible-bipartition) |
 | [1020-number-of-enclaves](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1020-number-of-enclaves) |
 | [1382-balance-a-binary-search-tree](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1382-balance-a-binary-search-tree) |
+| [1631-path-with-minimum-effort](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
@@ -78,6 +79,7 @@ Tracking my DSA journey through LeetCode — solutions in C++, covering arrays, 
 | [0994-rotting-oranges](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -127,6 +129,7 @@ Tracking my DSA journey through LeetCode — solutions in C++, covering arrays, 
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1382-balance-a-binary-search-tree](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1382-balance-a-binary-search-tree) |
+| [1631-path-with-minimum-effort](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1631-path-with-minimum-effort) |
 ## Stack
 |  |
 | ------- |
@@ -199,6 +202,7 @@ Tracking my DSA journey through LeetCode — solutions in C++, covering arrays, 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1631-path-with-minimum-effort](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1631-path-with-minimum-effort) |
 | [2104-sum-of-subarray-ranges](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Sliding Window
@@ -259,6 +263,7 @@ Tracking my DSA journey through LeetCode — solutions in C++, covering arrays, 
 | [0703-kth-largest-element-in-a-stream](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1046-last-stone-weight) |
+| [1631-path-with-minimum-effort](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1631-path-with-minimum-effort) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Merge Sort
 |  |
@@ -427,6 +432,7 @@ Tracking my DSA journey through LeetCode — solutions in C++, covering arrays, 
 | [0994-rotting-oranges](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1631-path-with-minimum-effort) |
 ## Simulation
 |  |
 | ------- |
@@ -490,6 +496,7 @@ Tracking my DSA journey through LeetCode — solutions in C++, covering arrays, 
 | [0785-is-graph-bipartite](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0886-possible-bipartition) |
 | [1020-number-of-enclaves](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Recursion
 |  |
@@ -542,4 +549,8 @@ Tracking my DSA journey through LeetCode — solutions in C++, covering arrays, 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0802-find-eventual-safe-states) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
