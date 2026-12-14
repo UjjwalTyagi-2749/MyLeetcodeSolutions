@@ -156,6 +156,7 @@ Tracking my DSA journey through LeetCode — solutions in C++, covering arrays, 
 | [0027-remove-element](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0042-trapping-rain-water) |
+| [0048-rotate-image](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0054-spiral-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -402,6 +403,7 @@ Tracking my DSA journey through LeetCode — solutions in C++, covering arrays, 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0268-missing-number) |
@@ -422,6 +424,7 @@ Tracking my DSA journey through LeetCode — solutions in C++, covering arrays, 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0054-spiral-matrix) |
 | [0130-surrounded-regions](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/UjjwalTyagi-2749/MyLeetcodeSolutions/tree/master/0200-number-of-islands) |
